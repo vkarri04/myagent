@@ -13,3 +13,5 @@ build/
 *.log
 .DS_Store
 resumes/
+uploads/
+applications/
